@@ -12,7 +12,7 @@ Saskatoon, Saskatchewan, Canada
 
 ## Profile
 
-Geneticist with a Ph.D. in Animal Science and 4+ years of research in quantitative genetics and genomics applied to livestock breeding. I currently support, maintain and develop the genomic evaluations behind a commercial swine breeding program at AcuFast (ST Genetics). Before industry, I spent four years in Dr. Luiz Brito's Livestock Genomics Lab at Purdue University (two years as a doctoral visiting scholar and two as a post-doctoral research assistant). My work there covered pigs, sheep, beef and dairy cattle, and poultry.
+Geneticist with a Ph.D. in Animal Science and 6+ years of research in quantitative genetics and genomics applied to livestock breeding. I currently support, maintain and develop the genomic evaluations behind a commercial swine breeding program at AcuFast (ST Genetics). Before industry, I spent four years in Dr. Luiz Brito's Livestock Genomics Lab at Purdue University (two years as a doctoral visiting scholar and two as a post-doctoral research assistant). My work there covered pigs, sheep, beef and dairy cattle, and poultry.
 
 My core strengths are genomic prediction (ssGBLUP, SNP- and haplotype-based, Bayesian), GWAS, genotype imputation, variance-component estimation, simulation, and genetic diversity analysis, together with turning complex analyses into automated, reproducible pipelines. I enjoy moving methods from academia into industry, and I am building toward leading research initiatives, designing and supervising experiments, and implementing new technologies, especially machine learning and AI for breeding program optimization.
 
